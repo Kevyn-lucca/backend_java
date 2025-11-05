@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="WebAproject2" default="default" basedir=".">
+    <description>Builds, tests, and runs the project WebAproject2.</description>
+    
+    <!-- Definir ANTES de importar -->
+    <property name="endorsed.classpath.cmd.line.arg" value=""/>
+    
+    <import file="nbproject/build-impl.xml"/>
+    
+</project>
